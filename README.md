@@ -6,7 +6,7 @@ I go by **Amboyy**. I study Informatics at Universitas Muhammadiyah Makassar and
 
 ## Selected work
 
-**[CampusMate](https://github.com/Emil-02/Campus_Hub)** · Flutter · [See the import flow](https://github.com/Emil-02/Campus_Hub#-fitur)
+**[CampusMate](https://github.com/Emil-02/Campus_Hub)** · Flutter · [See the import flow](https://github.com/Emil-02/Campus_Hub#coba-impor-krs)
 
 Turn a photo of a course registration form into a weekly schedule, track deadlines, and export them to your calendar.
 
