@@ -6,21 +6,25 @@ I go by **Amboyy**. I study Informatics at Universitas Muhammadiyah Makassar and
 
 ## Selected work
 
-**[CampusMate](https://github.com/Emil-02/Campus_Hub)** · Flutter
+**[CampusMate](https://github.com/Emil-02/Campus_Hub)** · Flutter · [See the import flow](https://github.com/Emil-02/Campus_Hub#-fitur)
 
 Turn a photo of a course registration form into a weekly schedule, track deadlines, and export them to your calendar.
 
-**[Temuin](https://github.com/Emil-02/Temuin)** · Next.js
+**[Temuin](https://github.com/Emil-02/Temuin)** · Next.js · [Try the demo](https://temuin-kohl.vercel.app/)
 
 Match lost items with found reports. Owners can verify a claim and arrange a handover through private chat.
 
-**[sensor](https://github.com/Emil-02/sensor)** · Go
+**[sensor](https://github.com/Emil-02/sensor)** · Go · [Open the web app](https://emil-02.github.io/sensor/)
 
 Mask Indonesian ID numbers, phone numbers, and names before sharing a screenshot, spreadsheet, or log.
 
-**[gh-spruce](https://github.com/Emil-02/gh-spruce)** · Go
+**[gh-spruce](https://github.com/Emil-02/gh-spruce)** · Go · [Quick start](https://github.com/Emil-02/gh-spruce#quick-start)
 
 Audit a GitHub repository from the command line and open a pull request for missing files such as a license or CI workflow.
+
+**[Kamus Konjo Bersuara](https://github.com/Emil-02/kamus-konjo)** · Web
+
+Explore an Indonesian–Konjo dictionary with two-way search and a preview of the pronunciation curation workflow.
 
 ## Security and developer tools
 
